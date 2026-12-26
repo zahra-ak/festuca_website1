@@ -234,15 +234,15 @@
 
     .hero-copy p{font-size:21px;line-height:1.1;color:#ffffff;max-width:500px;margin-bottom:27px; font-family: cursive}
     .primary-btn{display:inline-flex; font-weight: 700;font-family: cursive;   align-items:center;gap:25px;background:#b88e65; ;color: #49352d;padding:12px 22px;border-radius:14px;font-size:13px; transition: all 300ms linear;   box-shadow:
-            0 4px 15px  #49352d;,
-    0 8px 20px #a0bda8;,
+            0 4px 15px  #49352d,
+    0 8px 20px #a0bda8,
     inset 0 1px 3px #a0bda8;
     }
     .primary-btn:hover{
         background: #b88e65;
         box-shadow:
-                0 4px 15px #695046;,
-    0 8px 20px #a0bda8;,
+                0 4px 15px #695046,
+    0 8px 20px #a0bda8,
     inset 0 1px 3px #a0bda8;
     }
 
@@ -252,14 +252,14 @@
     .primary-btn:hover{background: #b88e65;transform:translateY(-2px)}
     .primary-btn span,.text-link span,.product-card a span{font-size:20px;line-height:1}
     .primary-btn-inner{display:inline-flex; font-weight: 700; font-family: cursive;    align-items:center;gap:15px;background: #b88e65;color:#49352d;padding:12px 22px;border-radius:14px;font-size:13px;transition:.25s; margin-right: 15px;box-shadow:
-            0 4px 15px  #49352d;,
-    0 8px 20px #a0bda8;,
+            0 4px 15px  #49352d,
+    0 8px 20px #a0bda8,
     inset 0 1px 3px #a0bda8; }
     .primary-btn-inner:hover{
         background: #b88e65;
         box-shadow:
-                0 4px 15px #695046;,
-    0 8px 20px #a0bda8;,
+                0 4px 15px #695046,
+    0 8px 20px #a0bda8,
     inset 0 1px 3px #a0bda8;
     }
     .primary-btn-inner:hover{background: #b88e65;transform:translateY(-2px)}
@@ -890,15 +890,15 @@
 
     .hero-copy p{font-size:20px;line-height:1.1;color:#ffffff;max-width:500px;margin-bottom:27px; font-family: cursive}
     .primary-btn{display:inline-flex; font-weight: 700;font-family: cursive;   align-items:center;gap:25px;background:#b88e65; ;color: #49352d;padding:12px 22px;border-radius:14px;font-size:13px; transition: all 300ms linear;   box-shadow:
-            0 4px 15px  #49352d;,
-    0 8px 20px #a0bda8;,
+            0 4px 15px  #49352d,
+    0 8px 20px #a0bda8,
     inset 0 1px 3px #a0bda8;
     }
     .primary-btn:hover{
         background: #b88e65;
         box-shadow:
-                0 4px 15px #695046;,
-    0 8px 20px #a0bda8;,
+                0 4px 15px #695046,
+    0 8px 20px #a0bda8,
     inset 0 1px 3px #a0bda8;
     }
 
@@ -908,14 +908,14 @@
     .primary-btn:hover{background: #b88e65;transform:translateY(-2px)}
     .primary-btn span,.text-link span,.product-card a span{font-size:20px;line-height:1}
     .primary-btn-inner{display:inline-flex; font-weight: 700; font-family: cursive;    align-items:center;gap:15px;background: #b88e65;color:#49352d;padding:12px 22px;border-radius:14px;font-size:13px;transition:.25s; margin-right: 15px;box-shadow:
-            0 4px 15px  #49352d;,
-    0 8px 20px #a0bda8;,
+            0 4px 15px  #49352d,
+    0 8px 20px #a0bda8,
     inset 0 1px 3px #a0bda8; }
     .primary-btn-inner:hover{
         background: #b88e65;
         box-shadow:
-                0 4px 15px #695046;,
-    0 8px 20px #a0bda8;,
+                0 4px 15px #695046,
+    0 8px 20px #a0bda8,
     inset 0 1px 3px #a0bda8;
     }
     .primary-btn-inner:hover{background: #b88e65;transform:translateY(-2px)}
